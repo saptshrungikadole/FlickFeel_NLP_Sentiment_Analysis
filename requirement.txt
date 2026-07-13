@@ -1,0 +1,7 @@
+streamlit==1.46.1
+torch==2.7.1
+transformers==4.53.2
+requests==2.32.4
+safetensors==0.5.3
+huggingface-hub==0.33.4
+tokenizers==0.21.2
