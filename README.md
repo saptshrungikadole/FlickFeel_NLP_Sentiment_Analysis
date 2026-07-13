@@ -25,7 +25,7 @@ An AI-powered movie review sentiment analysis web application built using **Dist
 ## ▶️ Run Locally
 
 ```bash
-git clone https://github.com/your-username/FlickFeel.git
+git clone https://github.com/saptshrungikadole/FlickFeel.git
 cd FlickFeel
 pip install -r requirements.txt
 streamlit run app.py
