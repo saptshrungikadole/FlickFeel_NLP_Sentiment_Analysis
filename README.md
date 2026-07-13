@@ -1,4 +1,4 @@
-# FlickFeel_NLP_Sentiment_Analysis
+# FlickFeel NLP Sentiment Analysis
 
 An AI-powered movie review sentiment analysis web application built using **DistilBERT**, **PyTorch**, and **Streamlit**. FlickFeel classifies movie reviews as **Positive** or **Negative** in real time, providing confidence scores through an interactive and user-friendly interface.
 
